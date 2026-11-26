@@ -1,6 +1,6 @@
-<![CDATA[<div align="center">
+<div align="center">
 
-# ⚡ EcomSystems
+# 🛒 Nexora Tech Store
 ### Full-Stack MERN E-Commerce Platform
 
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
@@ -10,11 +10,25 @@
 [![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/atlas)
 [![Razorpay](https://img.shields.io/badge/Razorpay-Payment-02042B?style=for-the-badge&logo=razorpay&logoColor=white)](https://razorpay.com)
 
-A production-ready, full-stack e-commerce platform with a React storefront, Express.js REST APIs, MongoDB Atlas database, Razorpay payment gateway, ImageKit media storage, and a dedicated Admin Dashboard — all deployable in one click on **Render**.
-
-[🔗 Live Demo](#-deployment) · [📖 Docs](#-quick-start-local-development) · [🐛 Issues](https://github.com/Jeet-827/EcomSystems/issues)
+[🔗 Live Demo](#-deployment) · [📖 Docs](#-quick-start-local-development) · [🐛 Issues](https://github.com/Kishorhadiya/Nexora-Tech-Store/issues)
 
 </div>
+
+---
+
+## 📝 Project Description
+
+**Nexora Tech Store** is a production-ready, full-stack e-commerce web application built using the **MERN stack** (MongoDB, Express.js, React, Node.js). It delivers a seamless online shopping experience for tech products — from browsing and searching to checkout and payment.
+
+The platform features a **responsive React storefront** powered by Vite and Tailwind CSS, offering customers an intuitive product catalog with real-time search, category filtering, persistent cart management, and secure checkout via **Razorpay** (supporting UPI, cards, net banking, and wallets) alongside Cash on Delivery.
+
+On the backend, two separate **Express.js REST APIs** handle customer-facing operations and admin management independently, both connected to a **MongoDB Atlas** cloud database. Product images are stored and delivered through **ImageKit CDN** for fast, optimized loading.
+
+A dedicated **Admin Dashboard** empowers store managers with complete control — including product CRUD operations with cloud image uploads, order status tracking and updates, customer management, and real-time revenue analytics.
+
+The entire application is designed for **one-click deployment** using Render's Blueprint system (`render.yaml`), which orchestrates all three services (Frontend, Backend, Admin API) automatically. Alternatively, the frontend can be deployed independently on Vercel.
+
+This project was developed as part of an **internship** to demonstrate practical skills in full-stack web development, RESTful API design, payment gateway integration, cloud deployment, and modern frontend engineering with React 19.
 
 ---
 
@@ -29,7 +43,7 @@ A production-ready, full-stack e-commerce platform with a React storefront, Expr
 ## 🗂️ Repository Structure
 
 ```
-EcomSystems/
+Nexora-Tech-Store/
 ├── Frontend/           # React 19 + Vite SPA (Customer Storefront)
 │   ├── src/
 │   │   ├── pages/      # Landing, Home, AllProducts, Cart, Checkout, Login, Register, Profile, etc.
@@ -46,7 +60,11 @@ EcomSystems/
 │
 ├── Admin/              # Express Admin API (Port 8000)
 │   ├── routes/         # Admin auth, product management, order status, customers
-│   └── server.js
+│   ├── controller/     # Business logic controllers
+│   ├── middleware/      # Multer file upload middleware
+│   ├── config/         # DB & ImageKit configuration
+│   ├── models/         # Admin, Product, Order, User models
+│   └── index.js
 │
 ├── render.yaml         # Render.com Blueprint (3-service auto-deploy)
 ├── vercel.json         # Vercel deployment config (Frontend only)
@@ -65,6 +83,7 @@ EcomSystems/
 - **Cart & Checkout** — Persistent cart with item quantity management and order summary
 - **Payments** — Integrated **Razorpay** payment gateway (UPI, Cards, Netbanking, Wallets) + Cash on Delivery
 - **Authentication** — JWT-based login/register with secure token storage and auto-refresh
+- **OAuth Login** — Google and GitHub social login via Passport.js
 - **User Profile** — Order history with status tracking, profile management
 - **Responsive Design** — Mobile-first layout with a hamburger drawer, built entirely with **Tailwind CSS**
 
@@ -92,8 +111,8 @@ EcomSystems/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Jeet-827/EcomSystems.git
-cd EcomSystems
+git clone https://github.com/Kishorhadiya/Nexora-Tech-Store.git
+cd Nexora-Tech-Store
 ```
 
 ---
@@ -147,7 +166,7 @@ npm run dev
 # Terminal 2 — Admin API (Port 8000)
 cd Admin
 npm install
-npm start
+npm run dev
 ```
 
 ```bash
@@ -182,7 +201,7 @@ This project includes a **`render.yaml` Blueprint** for one-click deployment of 
 
 ### Option B — Vercel (Frontend Only)
 
-1. Import `Jeet-827/EcomSystems` in [Vercel](https://vercel.com)
+1. Import the repository in [Vercel](https://vercel.com)
 2. Vercel detects `vercel.json` and builds only the `Frontend/`
 3. Set environment variables:
    - `VITE_API_URL` → your Backend API URL
@@ -197,10 +216,14 @@ This project includes a **`render.yaml` Blueprint** for one-click deployment of 
 | **Frontend** | React 19, Vite 8, Tailwind CSS v4, React Router v7 |
 | **State** | React Context API |
 | **Backend** | Node.js, Express.js, JWT, bcrypt |
+| **Auth** | Passport.js (Google OAuth, GitHub OAuth) |
 | **Admin API** | Node.js, Express.js, JWT |
 | **Database** | MongoDB Atlas (Mongoose ODM) |
+| **Caching** | Node-Cache (server-side) |
 | **Payments** | Razorpay (UPI, Cards, COD) |
 | **Media** | ImageKit (CDN image upload & delivery) |
+| **Security** | Helmet, CORS, Compression |
+| **Testing** | Vitest, Supertest, React Testing Library |
 | **Deployment** | Render (full-stack) / Vercel (frontend) |
 | **Icons** | React Icons (Font Awesome) |
 | **Notifications** | React Toastify |
@@ -276,9 +299,8 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 <div align="center">
 
-Crafted with ❤️ by **[Jeet](https://github.com/Jeet-827)** & **[Kishor Hadiya](https://github.com/Kishorhadiya)**
+Crafted with ❤️ by **[Kishor Hadiya](https://github.com/Kishorhadiya)** & **[Jeet](https://github.com/Jeet-827)**
 
 ⭐ Star this repo if you found it helpful!
 
 </div>
-]]>
