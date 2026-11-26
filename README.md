@@ -11,8 +11,6 @@
 [![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/atlas)
 [![Razorpay](https://img.shields.io/badge/Razorpay-Payment-02042B?style=for-the-badge&logo=razorpay&logoColor=white)](https://razorpay.com)
 
-[🔗 Live Demo](#-deployment) · [📖 Docs](#-quick-start-local-development) · [🐛 Issues](https://github.com/Kishorhadiya/Nexora-Tech-Store/issues)
-
 </div>
 
 ---
