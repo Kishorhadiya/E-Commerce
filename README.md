@@ -1,6 +1,7 @@
 <div align="center">
 
 # 🛒 Nexora Tech Store
+
 ### Full-Stack MERN E-Commerce Platform
 
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
@@ -34,8 +35,8 @@ This project was developed as part of an **internship** to demonstrate practical
 
 ## 📸 Screenshots
 
-| Landing Page | Product Catalog | Admin Dashboard |
-|---|---|---|
+| Landing Page                                                     | Product Catalog                                    | Admin Dashboard                       |
+| ---------------------------------------------------------------- | -------------------------------------------------- | ------------------------------------- |
 | Auto-rotating banner carousel with gradient 80s-retro aesthetics | Paginated grid with category filters & live search | Full product & order management panel |
 
 ---
@@ -76,6 +77,7 @@ Nexora-Tech-Store/
 ## ✨ Features
 
 ### 🛍️ Customer Storefront
+
 - **Hero Banner Carousel** — Auto-rotating 360° product banners with dynamic color gradients and smooth slide animations
 - **Product Catalog** — Server-side paginated grid with real-time category filtering and keyword search
 - **Product Details** — Full product page with image gallery, description, pricing & add-to-cart
@@ -88,6 +90,7 @@ Nexora-Tech-Store/
 - **Responsive Design** — Mobile-first layout with a hamburger drawer, built entirely with **Tailwind CSS**
 
 ### 🛡️ Admin Dashboard
+
 - **Product Management** — Add, edit, delete products with **ImageKit** cloud image upload
 - **Order Management** — View all orders, update status (`pending → shipping → delivered`)
 - **Customer Management** — Browse all registered users
@@ -100,6 +103,7 @@ Nexora-Tech-Store/
 ## 🚀 Quick Start (Local Development)
 
 ### Prerequisites
+
 - **Node.js** v18 or higher
 - **npm** v9+
 - **MongoDB Atlas** cluster (free tier works)
@@ -120,6 +124,7 @@ cd Nexora-Tech-Store
 ### 2. Configure Environment Variables
 
 #### 📦 Backend — `Backend/.env`
+
 ```env
 PORT=5000
 MONGO_URL=mongodb+srv://<user>:<pass>@cluster.mongodb.net/ecom
@@ -134,6 +139,7 @@ RAZOR_2=your_razorpay_key_secret
 ```
 
 #### 🔐 Admin — `Admin/.env`
+
 ```env
 AdminPORT=8000
 MONGO_URL=mongodb+srv://<user>:<pass>@cluster.mongodb.net/ecom
@@ -144,6 +150,7 @@ urlEndpoint=https://ik.imagekit.io/your_imagekit_id
 ```
 
 #### 🌐 Frontend — `Frontend/.env`
+
 ```env
 VITE_API_URL=http://localhost:5000
 VITE_ADMIN_API_URL=http://localhost:8000
@@ -211,22 +218,22 @@ This project includes a **`render.yaml` Blueprint** for one-click deployment of 
 
 ## 🛠️ Tech Stack
 
-| Layer | Technology |
-|---|---|
-| **Frontend** | React 19, Vite 8, Tailwind CSS v4, React Router v7 |
-| **State** | React Context API |
-| **Backend** | Node.js, Express.js, JWT, bcrypt |
-| **Auth** | Passport.js (Google OAuth, GitHub OAuth) |
-| **Admin API** | Node.js, Express.js, JWT |
-| **Database** | MongoDB Atlas (Mongoose ODM) |
-| **Caching** | Node-Cache (server-side) |
-| **Payments** | Razorpay (UPI, Cards, COD) |
-| **Media** | ImageKit (CDN image upload & delivery) |
-| **Security** | Helmet, CORS, Compression |
-| **Testing** | Vitest, Supertest, React Testing Library |
-| **Deployment** | Render (full-stack) / Vercel (frontend) |
-| **Icons** | React Icons (Font Awesome) |
-| **Notifications** | React Toastify |
+| Layer             | Technology                                         |
+| ----------------- | -------------------------------------------------- |
+| **Frontend**      | React 19, Vite 8, Tailwind CSS v4, React Router v7 |
+| **State**         | React Context API                                  |
+| **Backend**       | Node.js, Express.js, JWT, bcrypt                   |
+| **Auth**          | Passport.js (Google OAuth, GitHub OAuth)           |
+| **Admin API**     | Node.js, Express.js, JWT                           |
+| **Database**      | MongoDB Atlas (Mongoose ODM)                       |
+| **Caching**       | Node-Cache (server-side)                           |
+| **Payments**      | Razorpay (UPI, Cards, COD)                         |
+| **Media**         | ImageKit (CDN image upload & delivery)             |
+| **Security**      | Helmet, CORS, Compression                          |
+| **Testing**       | Vitest, Supertest, React Testing Library           |
+| **Deployment**    | Render (full-stack) / Vercel (frontend)            |
+| **Icons**         | React Icons (Font Awesome)                         |
+| **Notifications** | React Toastify                                     |
 
 ---
 
@@ -234,50 +241,50 @@ This project includes a **`render.yaml` Blueprint** for one-click deployment of 
 
 ### Backend (Port 5000)
 
-| Method | Endpoint | Description |
-|---|---|---|
-| `POST` | `/api/v1/signup` | Register new user |
-| `POST` | `/api/v1/signin` | Login user |
-| `GET` | `/api/v1/product/productget` | Get all products (paginated) |
-| `GET` | `/api/v1/product/categories` | Get categories with product preview |
-| `GET` | `/api/v1/search/search?q=` | Live product search |
-| `POST` | `/api/v1/cartdata/cartitem` | Add item to cart |
-| `GET` | `/api/v1/cartdata/cartget` | Get user cart |
-| `DELETE` | `/api/v1/cartdata/delete/:id` | Remove cart item |
-| `POST` | `/api/v1/order/create` | Create order (COD) |
-| `POST` | `/api/v1/order/razorpay` | Create Razorpay payment order |
-| `GET` | `/api/v1/order/userorders` | Get user's orders |
+| Method   | Endpoint                      | Description                         |
+| -------- | ----------------------------- | ----------------------------------- |
+| `POST`   | `/api/v1/signup`              | Register new user                   |
+| `POST`   | `/api/v1/signin`              | Login user                          |
+| `GET`    | `/api/v1/product/productget`  | Get all products (paginated)        |
+| `GET`    | `/api/v1/product/categories`  | Get categories with product preview |
+| `GET`    | `/api/v1/search/search?q=`    | Live product search                 |
+| `POST`   | `/api/v1/cartdata/cartitem`   | Add item to cart                    |
+| `GET`    | `/api/v1/cartdata/cartget`    | Get user cart                       |
+| `DELETE` | `/api/v1/cartdata/delete/:id` | Remove cart item                    |
+| `POST`   | `/api/v1/order/create`        | Create order (COD)                  |
+| `POST`   | `/api/v1/order/razorpay`      | Create Razorpay payment order       |
+| `GET`    | `/api/v1/order/userorders`    | Get user's orders                   |
 
 ### Admin (Port 8000)
 
-| Method | Endpoint | Description |
-|---|---|---|
-| `POST` | `/api/v1/admin/login` | Admin login |
-| `POST` | `/api/v1/adminproduct/add` | Add new product |
-| `GET` | `/api/v1/adminproduct/get` | Get all products |
-| `PUT` | `/api/v1/adminproduct/edit/:id` | Edit product |
-| `DELETE` | `/api/v1/adminproduct/delete/:id` | Delete product |
-| `GET` | `/api/v1/adminorder/allorders` | Get all customer orders |
-| `PUT` | `/api/v1/adminorder/status/:id` | Update order status |
-| `GET` | `/api/v1/admincustomer/all` | Get all customers |
+| Method   | Endpoint                          | Description             |
+| -------- | --------------------------------- | ----------------------- |
+| `POST`   | `/api/v1/admin/login`             | Admin login             |
+| `POST`   | `/api/v1/adminproduct/add`        | Add new product         |
+| `GET`    | `/api/v1/adminproduct/get`        | Get all products        |
+| `PUT`    | `/api/v1/adminproduct/edit/:id`   | Edit product            |
+| `DELETE` | `/api/v1/adminproduct/delete/:id` | Delete product          |
+| `GET`    | `/api/v1/adminorder/allorders`    | Get all customer orders |
+| `PUT`    | `/api/v1/adminorder/status/:id`   | Update order status     |
+| `GET`    | `/api/v1/admincustomer/all`       | Get all customers       |
 
 ---
 
 ## 📁 Environment Variables Summary
 
-| Variable | Service | Description |
-|---|---|---|
-| `MONGO_URL` | Backend, Admin | MongoDB Atlas connection string |
-| `SECRET_ONE` | Backend | JWT access token secret |
-| `SECRET_TWO` | Backend | JWT refresh token secret |
-| `ADMINKEY` | Backend, Admin | Admin JWT secret |
-| `publicKey` | Backend, Admin | ImageKit public key |
-| `privateKey` | Backend, Admin | ImageKit private key |
-| `urlEndpoint` | Backend, Admin | ImageKit URL endpoint |
-| `RAZOR_1` | Backend | Razorpay Key ID |
-| `RAZOR_2` | Backend | Razorpay Key Secret |
-| `VITE_API_URL` | Frontend | Backend API base URL |
-| `VITE_ADMIN_API_URL` | Frontend | Admin API base URL |
+| Variable             | Service        | Description                     |
+| -------------------- | -------------- | ------------------------------- |
+| `MONGO_URL`          | Backend, Admin | MongoDB Atlas connection string |
+| `SECRET_ONE`         | Backend        | JWT access token secret         |
+| `SECRET_TWO`         | Backend        | JWT refresh token secret        |
+| `ADMINKEY`           | Backend, Admin | Admin JWT secret                |
+| `publicKey`          | Backend, Admin | ImageKit public key             |
+| `privateKey`         | Backend, Admin | ImageKit private key            |
+| `urlEndpoint`        | Backend, Admin | ImageKit URL endpoint           |
+| `RAZOR_1`            | Backend        | Razorpay Key ID                 |
+| `RAZOR_2`            | Backend        | Razorpay Key Secret             |
+| `VITE_API_URL`       | Frontend       | Backend API base URL            |
+| `VITE_ADMIN_API_URL` | Frontend       | Admin API base URL              |
 
 ---
 
@@ -299,7 +306,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 <div align="center">
 
-Crafted with ❤️ by **[Kishor Hadiya](https://github.com/Kishorhadiya)** & **[Jeet](https://github.com/Jeet-827)**
+Crafted with ❤️ by **[Kishor Hadiya](https://github.com/Kishorhadiya)**
 
 ⭐ Star this repo if you found it helpful!
 
